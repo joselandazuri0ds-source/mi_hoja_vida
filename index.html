@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mi portafolio</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-MKn5NWVBEuQXJE7TSKSgPUmMiSCmVTfCsR+VSSeQpHnoyJQZZFn/kBn+Ht5jZDPQ" crossorigin="anonymous">
+    <script type="module" src="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/js/bootstrap.bundle.min.js" integrity="sha384-+PW0IDVGGwmpaBQvcXY+W0BcpHpITFB3dSfSoGvDdHtLbrLpSbpGcvtQRM/BJpz+" crossorigin="anonymous"></script>
+
+
+    <style>
+        html {
+            scroll-behavior: smooth;
+        }
+        
+        section {
+            padding-top: 80px;
+            scroll-margin-top: 80px;
+        }
+    </style>
+</head>
+
+<body>
+
+
+    <nav class="navbar sm:navbar-expand bg-1 fg-2">
+        <div class="container-fluid">
+            <a class="navbar-brand" href="#descripcion">DESCRIPCION</a>
+            <button class="btn-icon navbar-toggler" type="button" data-bs-toggle="drawer" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon" aria-hidden="true"></span>
+            </button>
+            <dialog class="drawer drawer-end" id="navbarNav" aria-labelledby="navbarNavLabel">
+                <div class="drawer-header">
+                    <h5 class="drawer-title" id="navbarNavLabel">MENÚ</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="drawer" aria-label="Close"></button>
+                </div>
+                <div class="drawer-body">
+                    <ul class="navbar-nav">
+                        <li class="nav-item">
+                            <a class="nav-link active" aria-current="page" href="#descripcion">DESCRIPCION</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#menu">MENU</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#apoyo">APOYO</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#contacto">CONTACTO</a>
+                        </li>
+                    </ul>
+                </div>
+            </dialog>
+        </div>
+    </nav>
+
+
+    <section id="descripcion">
+        <img src="foto.jpg" alt="Mi foto de perfil" id="perfil" width="200">
+        <h1 id="titulo">JOSE DEYNER LANDAZURI</h1>
+        <h2 id="subtitulo">SISTEMAS EN DESARROLLO</h2>
+
+        <p>Soy una persona responsable con ganas de progresar y llegar a ser empresario, compartir el conocimiento con los demás y aprender de los demás. Me gusta trabajar en equipo y ayudar a los demás.</p>
+    </section>
+
+
+    <section id="menu">
+        <h3>🛠️ Mis Servicios</h3>
+        <ul>
+            <li><strong>Reparación de celulares y dispositivos electrónicos</strong> - Diagnóstico y solución de fallas</li>
+            <li><strong>Desarrollo web básico</strong> - Páginas personales y portafolios</li>
+            <li><strong>Asesoría técnica</strong> - Consultas sobre tecnología y reparaciones</li>
+        </ul>
+
+        <h3>📂 Proyectos Realizados</h3>
+        <ul>
+            <li>Portafolio personal (esta página)</li>
+            <li>[Aquí agregarás futuros proyectos]</li>
+        </ul>
+
+        <h3>🎯 Hobbies</h3>
+        <ul>
+            <li>JUGAR FÚTBOL</li>
+            <li>SALIR EN MOTO A CONOCER LUGARES</li>
+            <li>ESCUCHAR MÚSICA</li>
+            <li>INVESTIGAR SOBRE TECNOLOGÍA Y REPARACIONES</li>
+        </ul>
+    </section>
+
+
+    <section id="apoyo">
+        <h3>🎓 Formación Académica</h3>
+        <h3>TECNICO BACHILLER COMERCIAL</h3>
+        <ul>
+            <li><strong>LICEO MIXTO LAS LAJAS</strong> - TECNICO COMERCIAL</li>
+            <li><strong>SEMINARIO REPARACION DE CELULARES</strong></li>
+        </ul>
+
+        <h3>💼 Experiencias Laborales</h3>
+        <ul>
+            <li>
+                <strong>Auxiliar de bodega durante 6 años en el área de alistamiento, despacho, control de inventario entre otras funciones</strong>
+            </li>
+        </ul>
+
+        <h3>⚡ Habilidades</h3>
+        <p>EN ELECTRÓNICA</p>
+        <ul>
+            <li>DIAGNOSTICO DE FALLAS</li>
+            <li>REPARACION DE DISPOSITIVOS ELECTRONICOS</li>
+        </ul>
+
+        <h3>🚀 ¿Por qué estoy estudiando esta carrera?</h3>
+        <p>Siempre he querido aprender sobre tecnología y su impacto en la sociedad y complementarlo con la electrónica y llegar a ser un empresario.</p>
+
+        <h3>🎯 Expectativas al finalizar la carrera</h3>
+        <p>Al finalizar la carrera, espero:</p>
+        <ul>
+            <li>Conseguir un trabajo como desarrollador en una empresa donde pueda seguir aprendiendo.</li>
+            <li>Participar en proyectos desafiantes que me permitan crecer profesionalmente.</li>
+            <li>Contribuir a proyectos de código abierto.</li>
+        </ul>
+    </section>
+
+    <section id="contacto">
+        <div class="seccion formulario-contacto">
+            <h3>📬 ¿Quieres contactarme?</h3>
+            <p style="color: white; text-align: center; margin-bottom: 20px;">
+                Completa el siguiente formulario y me pondré en contacto contigo pronto.
+            </p>
+
+            <form id="formularioContacto">
+                <div class="campo">
+                    <label for="nombre">👤 Nombre completo:</label>
+                    <input type="text" id="nombre" name="nombre" placeholder="Ej: Juan Pérez" required>
+                </div>
+
+                <div class="campo">
+                    <label for="correo">📧 Correo electrónico:</label>
+                    <input type="email" id="correo" name="correo" placeholder="Ej: juan@correo.com" required>
+                </div>
+
+                <div class="campo">
+                    <label for="telefono">📱 Teléfono:</label>
+                    <input type="tel" id="telefono" name="telefono" placeholder="Ej: 3001234567">
+                </div>
+
+                <div class="campo">
+                    <label for="asunto">📌 Asunto:</label>
+                    <select id="asunto" name="asunto" required>
+                        <option value="">-- Selecciona una opción --</option>
+                        <option value="oferta">Oferta de trabajo</option>
+                        <option value="proyecto">Propuesta de proyecto</option>
+                        <option value="consulta">Consulta general</option>
+                        <option value="otro">Otro</option>
+                    </select>
+                </div>
+
+                <div class="campo">
+                    <label for="mensaje">💬 Mensaje:</label>
+                    <textarea id="mensaje" name="mensaje" rows="4" placeholder="Escribe tu mensaje aquí..." required></textarea>
+                </div>
+
+                <button type="submit" class="btn-enviar">📨 Enviar mensaje</button>
+            </form>
+
+            <div id="mensajeConfirmacion" class="mensaje-exito" style="display: none;">
+                ✅ ¡Gracias por contactarme! Recibiré tu mensaje pronto.
+            </div>
+        </div>
+    </section>
+
+
+    <footer style="text-align: center; padding: 20px;">
+        <p>🚀 ¡Página creada con HTML, CSS y JavaScript!</p>
+        <p>Desarrollado por Jose Deyner Landazuri - 2026</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+    <script>
+        document.querySelectorAll('#navbarNav a.nav-link').forEach(link => {
+            link.addEventListener('click', () => {
+                const drawer = document.getElementById('navbarNav');
+                if (drawer.open) {
+                    drawer.close();
+                }
+            });
+        });
+    </script>
+
+</body>
+
+</html>
